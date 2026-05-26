@@ -1,0 +1,6 @@
+gpu_stress
+gpu_stress.tmp.*
+logs/
+*.log
+*.out
+.DS_Store
